@@ -151,7 +151,7 @@ Guards | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Capt
 Red bat | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214159.png)  | 50 | Common enemy, very fast but very weak that aims to hit the player.
 Green heat | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214203.png)  | 300 | Rare enemy, who has a psychic attack which does not do much damage but does make it very resistant.
 Bones dragons | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214208.png)  | 1800 | Rare enemy, which has two attacks, both projectiles that are aimed at the player's current position faster than normal.
-Red fishes |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214208.png)   | 150 | Common enemy, that come in groups of 3, very fast but very weak that aims to hit the player.
+Red fishes |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214213.png)   | 150 | Common enemy, that come in groups of 3, very fast but very weak that aims to hit the player.
 Red turtle | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214218.png)  | 2200 | Common enemy, which has no attack, is very resistant and seeks to collide with the player.
 Gigant fish | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214221.png)  | 2500 | Common enemy, very resistant, that has a single attack, a horizontal bite.
 Slime | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214224.png)  | 3000 | Common enemy, whose objective is to corner the player.
@@ -169,7 +169,7 @@ Gigant Eel | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/
 Name | Sprite | Points | Description
 -- | -- | -- | --
 Banshinet | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214231.png)  | 9000 | We face Bashinet again, who has slightly changed his Sorcer Stricker, now instead of cannons he has saws which the player must dodge to finish him off.
-Violet Slime | ![This is an image]()  | 20000 | Violent Slime is a large blob monster. Its main form of attack is to wave one of its hands to release multiple small blobs that can be destroyed. The boss constantly moves along the walls, leaving a trail of smudges from his hands which then make their way to the player.
+Violet Slime | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214237.png)  | 20000 | Violent Slime is a large blob monster. Its main form of attack is to wave one of its hands to release multiple small blobs that can be destroyed. The boss constantly moves along the walls, leaving a trail of smudges from his hands which then make their way to the player.
 
 </div></b><!--EndFragment-->
 </body>
