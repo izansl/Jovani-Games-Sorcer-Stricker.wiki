@@ -1,3 +1,5 @@
+Genre and similar games
+
 The video game Sorcer Striker, first released in 1993, is a “shoot’em up” created by the company Raizing (known as Eighting). It was released in arcade format by Able Corporation in Japan, first, and later in Europe, specifically in May 1993. However, the game would be adapted for the X69000 video console released by Electronic Arts Victor on December 16, 1996, and for the FM Towns computer variant on
 
 When it comes to the “shoot’m up” genre, we colloquially refer to the “murderers” genre, which completely defines an experience mode in which the player solitary controls the character or target, usually a spaceship, a plane or some other vehicle, which shoots projectiles at hordes of enemies that appear at the top of the screen.
