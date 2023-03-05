@@ -5,7 +5,7 @@
 
 Name | Sprite | Sprite in game | Description
 -- | -- | -- | --
-Gain |![This is an image](file:///C:/Users/erkab/Downloads/Captura%20de%20pantalla_20230305_213548.md)|   | Gain is a self-proclaimed knight errant and bounty hunter who is always traveling in search of the ultimate weapon with his monkey Shain. Gain pilots the Valhallyzer, a Sorcer Striker that he won on a bet.
+Gain |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Assets/Captura_de_pantalla_20230305_213548.png)|   | Gain is a self-proclaimed knight errant and bounty hunter who is always traveling in search of the ultimate weapon with his monkey Shain. Gain pilots the Valhallyzer, a Sorcer Striker that he won on a bet.
 Chitta |   |   | Chitta is a young magic user and the granddaughter of one of the four legendary heroes who once saved the world from a great evil. He eventually got bored of his hometown and sneaked out while taking his grandfather's Gun-Dalf Sorcer Striker.
 Miyamoto |   |   | Miyamoto is a dragon who was orphaned at a young age, losing his parents during a great war long ago. He was eventually found and adopted by an old ninja master.
 Bornnam |   |   | Bornnam is an eccentric and enigmatic old wizard. He is an old acquaintance of Chitta's grandfather, who fought in a great war a long time ago. Well versed in the dark arts, he spends most of his time studying his dark magic.
