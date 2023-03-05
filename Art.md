@@ -82,6 +82,7 @@ This first level takes place in the capital of the Kingdom of Basalna, so we sti
 
 ## Level 2: Brigadoon.
 Upon reaching Brigadoon we find that we have increased enormously in height, and we find ourselves in the sky, where we will fight a wide variety of enemies, from some that we have already seen before, to variants of these, to completely new enemies. Still, the numerous enemies, structures, and boss are all elements built with human-like labor, which still makes us think it's based on something relatively realistic. This makes us continue to maintain the mentality that we have not strayed far, and we are relatively safe, although the background no longer supports this feeling. On the other hand, the background is nothing more than a huge row of clouds.
+
 <img  src="https://user-images.githubusercontent.com/125640186/222988215-2979c47c-239a-46d2-b247-ad937d646050.png" width="20%" height="20%">
 <img  src="https://user-images.githubusercontent.com/125640186/222988227-0788e225-1b61-4638-8e75-16583d7979c3.png" width="20%" height="20%">
 
