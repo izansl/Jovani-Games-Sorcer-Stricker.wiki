@@ -1,10 +1,39 @@
 # - Mood analysis: 
 The game art mood is mainly science fantasy-themed, since the story itself narrates a fantastic situation, where our main characters are going to fight with beings that do not exist in real life, the goblins. It is for this reason understandable to imagine that the game art mood will be, as we have mentioned, science fiction.
+<img  src="https://user-images.githubusercontent.com/125640186/222989552-cdf377c6-bd97-491b-9e95-b8747eb15f74.png" width="30%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222989565-5cc118ea-9ea3-4c38-a46c-2a80831710fc.png" width="20%" height="20%">
                  
 As the game progresses, we find ourselves with landscapes, scenarios, and enemies that are further from reality, and each time we find ourselves with more desolate, empty, and hopeless landscapes.
 
 # - Sprites: 
-![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_213722.png) 
+
+<img  src="https://user-images.githubusercontent.com/125640186/222989608-4b2d4967-9db4-4c4f-92e6-dadae90da87a.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222989619-a911f72a-df31-4e00-9172-4c5a3a8ad034.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222989625-c23ed345-6910-43cd-a78a-b4c693d0b2c0.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222989630-02adba01-7e1c-4e51-a050-5e1ea7e83ea4.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222989660-ce65bb17-3894-43ad-89be-e40a2b037fce.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222989671-30cdbf0a-64a5-455a-9d2b-95c26716b7c4.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222989678-7236b2fe-1aa8-469e-82f9-227016a7ca07.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222989703-c87953cc-bc86-4b6e-81b0-6234791a1c17.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222989715-8982787a-2aee-494e-8b9d-30243703fac1.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222989721-0fe3dc23-cd93-4e20-be1c-003e905ec15a.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222989731-f217eecc-108e-4838-9d86-01d420c006a3.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222989737-c84cfea4-dd39-4433-8ce8-78c3e093338f.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222989750-07a63edc-650e-465d-b3fe-9fcc0bfe12ee.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222989759-e2f40f24-66c3-428d-b572-14d18333dfd2.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222989767-16a43c59-5c57-40dd-b0a5-d10e206c34a3.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222989772-da0a7533-4f04-4940-8d11-f0020a909cbb.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222989779-3f56eed0-d4db-4121-823b-42a60c41dc30.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222989786-67918067-d165-4350-b150-ac7fe6b42ecb.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222989802-d27e2243-8c7c-4818-ab6b-682ace781c27.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222989812-4f66f23b-bae5-4366-ba18-e67f97f67313.png" width="20%" height="20%">
+<img  src="" width="20%" height="20%">
+<img  src="" width="20%" height="20%">
+<img  src="" width="20%" height="20%">
+<img  src="" width="20%" height="20%">
+<img  src="" width="20%" height="20%">
+<img  src="" width="20%" height="20%">
+
 # - Level art: 
 ## Level 1: Floating Castle Town.
 This first level takes place in the capital of the Kingdom of Basalna, so we still find practically throughout the entire level with forest, nature, and in general samples of peace and tranquility. This allows us to make sure that we are not fully into the danger yet. That is reflected in the art style, very illuminated and alive, both in the background and in the characters. The background consists mainly of trees, roads, houses, castles, and other constructions made with human labor. On the other hand, the enemies also have human features in their constructions, and therefore the vehicles that we can see are machines, some more technologically advanced than others, but apart from some dragon, which allows us to imagine what the enemies will be like in the future, we can’t see anything irregular.
