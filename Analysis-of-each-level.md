@@ -190,15 +190,15 @@ Despite being the 4th level, the truth is that if you were able to defeat the ee
 
 Name | Sprites | Points | Description
 -- | -- | -- | --
-Super dragon spaceship | ![This is an image]()  | 1500 | Rare enemy, very resistant but only has one attack, an easily dodgeable fire projectile.
-Fly spaceship | ![This is an image]()  | 600 | Common enemy, very fast but not very weak, does not die from a single attack.
-Desert tank | ![This is an image]()  | 300 | Common enemy, like the common tanks of other phases, what sets it apart is that it bursts out of the arena.
-Goblin Helicopter |![This is an image]()   | 4000 | Rare enemy, very resistant but very slow, has two attacks, both fire projectiles that are very slow
-Helicopter |![This is an image]()   | 3000 | Rare enemy, very resistant but very slow, it has a pipe up top that is the one that attacks you, easily dodgeable.
-Harpia with rocket |![This is an image]()   | 1300 | Rare enemy, more resistant than stage 3 harpies, throws a lot of feathers very fast. It may turn out to be an unexpected problem.
-Robots |![This is an image]()   | 1000 | Common enemy, has two attacks, throw your fists. Slow and weak, not a big problem.
-Dragon fighter |![This is an image]()   | 5000 | Very rare enemy, very resistant and fast when attacking. If you get to accumulate two it can be a big problem.
-Fly spaceship#@ |![This is an image]()   | 100 | Common enemy, very fast but weak, dies from a single attack.
+Super dragon spaceship | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214243.png)  | 1500 | Rare enemy, very resistant but only has one attack, an easily dodgeable fire projectile.
+Fly spaceship | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214246.png)  | 600 | Common enemy, very fast but not very weak, does not die from a single attack.
+Desert tank | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214251.png)  | 300 | Common enemy, like the common tanks of other phases, what sets it apart is that it bursts out of the arena.
+Goblin Helicopter |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214255.png)   | 4000 | Rare enemy, very resistant but very slow, has two attacks, both fire projectiles that are very slow
+Helicopter |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214305.png)   | 3000 | Rare enemy, very resistant but very slow, it has a pipe up top that is the one that attacks you, easily dodgeable.
+Harpia with rocket |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214309.png)   | 1300 | Rare enemy, more resistant than stage 3 harpies, throws a lot of feathers very fast. It may turn out to be an unexpected problem.
+Goblin Robot |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214312.png)   | 1000 | Common enemy, has two attacks, throw your fists. Slow and weak, not a big problem.
+Dragon fighter |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214315.png)   | 5000 | Very rare enemy, very resistant and fast when attacking. If you get to accumulate two it can be a big problem.
+Fly spaceship#2 |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214322.png)   | 100 | Common enemy, very fast but weak, dies from a single attack.
 
 </div></b><!--EndFragment-->
 </body>
@@ -211,7 +211,7 @@ Fly spaceship#@ |![This is an image]()   | 100 | Common enemy, very fast but we
 
 Name | Sprite | Points | Description
 -- | -- | -- | --
-Bashinet Special |![This is an image]()   | 70000 | The objective of this phase is to catch the rocket that transports our enemy Banshinet which is now renewed. He will start the fight by shooting various missiles from his wings, then shoot the player and launch wheel drones that will sweep the screen with bullets.
+Bashinet Special |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214329.png)   | 70000 | The objective of this phase is to catch the rocket that transports our enemy Banshinet which is now renewed. He will start the fight by shooting various missiles from his wings, then shoot the player and launch wheel drones that will sweep the screen with bullets.
 
 </div></b><!--EndFragment-->
 </body>
