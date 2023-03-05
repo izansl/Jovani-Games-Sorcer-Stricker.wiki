@@ -102,16 +102,16 @@ After a brief approach section, the player reaches the ship, having to fight bot
 
 Name | Sprites | Points | Description
 -- | -- | -- | --
-Little spaceship |![This is an image]()   | 100 | Common enemy, which has a single attack, a projectile that is aimed at the player's position at the moment.
-Flying tank | ![This is an image]()  | 150 | Common enemy, which has a single attack, a projectile that is aimed at the player's position at the moment.
-Goblin spaceship |![This is an image]()   | 250 | Common enemy, which has a single attack, a projectile that is aimed at the player's position at the moment.
-Tank | ![This is an image]()  | 150 | Common enemy, which has a single attack, a projectile that is aimed at the player's position at the moment.
-Super Goblin spaceship | ![This is an image]()  | 3000 | Rare enemy, which has two attacks, both projectiles that are aimed at the player's current position faster than normal.
-Flying mine |![This is an image]()   | 150 | Common enemy, which has a single attack, explode if it gets close to the player.
-Canon | ![This is an image]()  | 300 | Common enemy, which has a single attack, a projectile that is aimed at the player's position at the moment.
-Castle spaceship |![This is an image]()   | 2000 | Rare enemy, which has two attacks, both projectiles that are aimed at the player's current position faster than normal.
-Double canon |![This is an image]()   | 2500 | Rare enemy, which has two attacks, both projectiles that are aimed at the player's current position faster than normal.
-Mobile canon | ![This is an image]()  | 200 | Common enemy, which has a single attack, a projectile that is aimed at the player's position at the moment.
+Little spaceship |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214038.png)   | 100 | Common enemy, which has a single attack, a projectile that is aimed at the player's position at the moment.
+Flying tank | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214041.png)  | 150 | Common enemy, which has a single attack, a projectile that is aimed at the player's position at the moment.
+Goblin spaceship |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214048.png)   | 250 | Common enemy, which has a single attack, a projectile that is aimed at the player's position at the moment.
+Tank | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214053.png)  | 150 | Common enemy, which has a single attack, a projectile that is aimed at the player's position at the moment.
+Super Goblin spaceship | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214058.png)  | 3000 | Rare enemy, which has two attacks, both projectiles that are aimed at the player's current position faster than normal.
+Flying mine |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214102.png)   | 150 | Common enemy, which has a single attack, explode if it gets close to the player.
+Canon | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214118.png)  | 300 | Common enemy, which has a single attack, a projectile that is aimed at the player's position at the moment.
+Castle spaceship |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214114.png)   | 2000 | Rare enemy, which has two attacks, both projectiles that are aimed at the player's current position faster than normal.
+Double canon |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214118.png)   | 2500 | Rare enemy, which has two attacks, both projectiles that are aimed at the player's current position faster than normal.
+Mobile canon | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214123.png)  | 200 | Common enemy, which has a single attack, a projectile that is aimed at the player's position at the moment.
 
 </div></b><!--EndFragment-->
 </body>
@@ -124,7 +124,7 @@ Mobile canon | ![This is an image]()  | 200 | Common enemy, which has a single 
 
 Name | Sprite | Points | Description
 -- | -- | -- | --
-Skull Howard | ![This is an image]()  | 45000 | The only boss of the second level Skull Howard is a large ship with a skull face on the front and two mechanical claws. At first it shoots green shots from its head and stretches out its claws as it flies. After a while, it will charge up and shoot a series of blue skull fireballs that will be directed at the player.
+Skull Howard | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214127.png)  | 45000 | The only boss of the second level Skull Howard is a large ship with a skull face on the front and two mechanical claws. At first it shoots green shots from its head and stretches out its claws as it flies. After a while, it will charge up and shoot a series of blue skull fireballs that will be directed at the player.
 
 </div></b><!--EndFragment-->
 </body>
