@@ -8,7 +8,7 @@ Name | Sprite | Sprite in game | Description
 Gain |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Assets/Captura_de_pantalla_20230305_213548.png)| ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_213627.png)  | Gain is a self-proclaimed knight errant and bounty hunter who is always traveling in search of the ultimate weapon with his monkey Shain. Gain pilots the Valhallyzer, a Sorcer Striker that he won on a bet.
 Chitta |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_213633.png)   | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_213637.png)  | Chitta is a young magic user and the granddaughter of one of the four legendary heroes who once saved the world from a great evil. He eventually got bored of his hometown and sneaked out while taking his grandfather's Gun-Dalf Sorcer Striker.
 Miyamoto | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_213650.png)  | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_213656.png)  | Miyamoto is a dragon who was orphaned at a young age, losing his parents during a great war long ago. He was eventually found and adopted by an old ninja master.
-Bornnam | ![This is an image]()  | ![This is an image]()  | Bornnam is an eccentric and enigmatic old wizard. He is an old acquaintance of Chitta's grandfather, who fought in a great war a long time ago. Well versed in the dark arts, he spends most of his time studying his dark magic.
+Bornnam | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_213659.png)  | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_213706.png)  | Bornnam is an eccentric and enigmatic old wizard. He is an old acquaintance of Chitta's grandfather, who fought in a great war a long time ago. Well versed in the dark arts, he spends most of his time studying his dark magic.
 
 # Items
 <html>
@@ -17,10 +17,10 @@ Bornnam | ![This is an image]()  | ![This is an image]()  | Bornnam is an ecce
 
 Name | Sprites | Points | Description
 -- | -- | -- | --
-Coins Back | ![This is an image]()  | — | It turns out to be an entity which, when hit by a projectile, drops various gold coins that work as point multipliers when killing entities.
-Pink treasure |![This is an image]()   | — | It turns out to be an entity that as soon as a projectile hits it drops an object of the same color as the entity that, when picked up by the player, receives a power-up.
-Blue treasure |![This is an image]()   | — | It turns out to be an entity that as soon as a projectile hits it drops an object of the same color as the entity that, when picked up by the player, receives a power-up.
-Green treasure | ![This is an image]()  | — | It turns out to be an entity that as soon as a projectile hits it drops an object of the same color as the entity that, when picked up by the player, receives a power-up.
+Coins Back | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_213714.png)  | — | It turns out to be an entity which, when hit by a projectile, drops various gold coins that work as point multipliers when killing entities.
+Pink treasure |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_213722.png)   | — | It turns out to be an entity that as soon as a projectile hits it drops an object of the same color as the entity that, when picked up by the player, receives a power-up.
+Blue treasure |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_213730.png)   | — | It turns out to be an entity that as soon as a projectile hits it drops an object of the same color as the entity that, when picked up by the player, receives a power-up.
+Green treasure | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_213734.png)  | — | It turns out to be an entity that as soon as a projectile hits it drops an object of the same color as the entity that, when picked up by the player, receives a power-up.
 
 </div></b><!--EndFragment-->
 </body>
@@ -33,9 +33,9 @@ Green treasure | ![This is an image]()  | — | It turns out to be an entity th
 
 Name | Sprite | Description
 -- | -- | --
-Pink buff |![This is an image]()   | Power-up that gives you the ability to throw fireballs to the sides while increasing the damage of your main attack.
-Blue buff |![This is an image]()   | Power-up that gives you the ability to shoot lightning to the sides while increasing the damage of your main attack.
-Green buff | ![This is an image]()  | Power-up that gives you the ability to shoot lightning forward while increasing the damage of your main attack.
+Pink buff |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214018.png)   | Power-up that gives you the ability to throw fireballs to the sides while increasing the damage of your main attack.
+Blue buff |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214021.png)   | Power-up that gives you the ability to shoot lightning to the sides while increasing the damage of your main attack.
+Green buff | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214025.png)  | Power-up that gives you the ability to shoot lightning forward while increasing the damage of your main attack.
 
 </div></b><!--EndFragment-->
 </body>
@@ -57,15 +57,15 @@ The player being the first level will face mostly weak flying enemies and small 
 
 Name | Sprites | Points | Description
 -- | -- | -- | --
-Little spaceship | ![This is an image]()  | 100 | Common enemy, which has a single attack, a projectile that is aimed at the player's position at the moment.
-Goblin wizard |![This is an image]()   | 200 | Common enemy, which has a single attack, a fireball that is aimed at the player's position at the moment.
-Dragon spaceship |![This is an image]()   | 1000 | Rare enemy that has two attacks, both projectiles that are aimed at the player's position at the moment.
-Tank |![This is an image]()   | 150 | Common enemy, which has a single attack, a projectile that is aimed at the player's position at the moment.
-Super Goblin spaceship |![This is an image]()   | 1000 | Rare enemy, who has two attacks, both rockets that are directed at the player's position at the moment faster than normal.
-Cricket | ![This is an image]()  | 30 | Common enemy that does not attack.
-Turtle tank | ![This is an image]()  | 400 | Common enemy, which has a single attack, a projectile that is aimed at the player's position at the moment.
-Super tank | ![This is an image]()  | 500 | Rare enemy, which has two attacks, both projectiles that are aimed at the player's position at the moment faster than normal.
-Little dragon | ![This is an image]()  | 50 | Common enemy that accompanies the boss which does not attack directly but goes towards the player at high speed.
+Little spaceship | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_213739.png)  | 100 | Common enemy, which has a single attack, a projectile that is aimed at the player's position at the moment.
+Goblin wizard |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_213928.png)   | 200 | Common enemy, which has a single attack, a fireball that is aimed at the player's position at the moment.
+Dragon spaceship |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_213933.png)   | 1000 | Rare enemy that has two attacks, both projectiles that are aimed at the player's position at the moment.
+Tank |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_213939.png)   | 150 | Common enemy, which has a single attack, a projectile that is aimed at the player's position at the moment.
+Super Goblin spaceship |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_213943.png)   | 1000 | Rare enemy, who has two attacks, both rockets that are directed at the player's position at the moment faster than normal.
+Cricket | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_213947.png)  | 30 | Common enemy that does not attack.
+Turtle tank | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_213952.png)  | 400 | Common enemy, which has a single attack, a projectile that is aimed at the player's position at the moment.
+Super tank | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_213955.png)  | 500 | Rare enemy, which has two attacks, both projectiles that are aimed at the player's position at the moment faster than normal.
+Little dragon | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214000.png)  | 50 | Common enemy that accompanies the boss which does not attack directly but goes towards the player at high speed.
 
 </div><br /><br /></b><!--EndFragment-->
 </body>
@@ -79,9 +79,9 @@ Little dragon | ![This is an image]()  | 50 | Common enemy that accompanies the
 
 Name | Sprite | Points | Description
 -- | -- | -- | --
-Alkeron |![This is an image]()  | 20000 | The first boss of the level is a large fortification mounted on the back of a giant turtle. The turtle is constantly moving backwards, while the turrets mounted on the fortress fire at the player. Turrets can be destroyed to make the boss fight easier.
-Banshinet | ![This is an image]()  | 1000 | Bashinet controls his own Sorcer Striker, which is capable of attaching various equipment to itself, making each fight different from the next. When fighting as a boss, he uses a giant body with rocket launchers and laser cannons.
-Breath Dragon | ![This is an image]()  | 50000 | The final boss of the level is a heavy bomber with three headed dragons mounted on the front. For most of the fight, he simply flies while releasing many red dragons, stopping every so often to release a fiery breath from their heads. All heads can be destroyed, though only the center head is needed to defeat the boss.
+Alkeron |![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214005.png)  | 20000 | The first boss of the level is a large fortification mounted on the back of a giant turtle. The turtle is constantly moving backwards, while the turrets mounted on the fortress fire at the player. Turrets can be destroyed to make the boss fight easier.
+Banshinet | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214008.png)  | 1000 | Bashinet controls his own Sorcer Striker, which is capable of attaching various equipment to itself, making each fight different from the next. When fighting as a boss, he uses a giant body with rocket launchers and laser cannons.
+Breath Dragon | ![This is an image](https://github.com/izansl/Projecte-1/blob/main/Captura%20de%20pantalla_20230305_214013.png)  | 50000 | The final boss of the level is a heavy bomber with three headed dragons mounted on the front. For most of the fight, he simply flies while releasing many red dragons, stopping every so often to release a fiery breath from their heads. All heads can be destroyed, though only the center head is needed to defeat the boss.
 
 </div></b><!--EndFragment-->
 </body>
