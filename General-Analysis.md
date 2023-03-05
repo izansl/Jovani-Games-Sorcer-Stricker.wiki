@@ -14,12 +14,12 @@ As for the audience's reception of the game, it did not have a mediocre impact, 
 First of all, it should be noted that Sorcer Striker has been released on several platforms throughout its career. Therefore, it has been adapted to all kinds of different components for proper operation, namely, to three completely different platforms.
 
 
-# X68000:
+### X68000:
 
 The Sharp X68000 was released in 1987 in Japan. It was a little-known console as its distribution did not go beyond the country of manufacture, in addition to sharing space with the Atarasi ST and Amiga, which were considerably more developed than the Sharp in both performance capabilities and physical design.
 As for its processor, this was a Motorola 68000 at 10MHz, which consisted of 1MB of RAM. However, later notable improvements were included to its components to include 25MHz and 4MB of RAM along with an 80MB hard drive. Finally, this had a resolution of 768x512 pixels with a palette of 65536 colours and a maximum of 128 sprites running simultaneously.
 
-# FM Towns:
+### FM Towns:
 
 FM Towns was a computer (PC) version of Japanese origin, designed and marketed by Fujitsu from February 1989 to 1997. This was focused on the use of multimedia applications and computer games. As for its construction, different varieties were made, however, the first was based on an Intel 80386DX processor which performed at a clock speed of 16MHz and with 2MB of RAM memory. Additionally, it had a CD-ROM drive that read at simple speed and contained peripherals such as a mouse, a microphone and a gamepad. Its resolution was 640x400 pixels with a colour scale of 16 to 4096 and HSYNC of 24khz.
 
