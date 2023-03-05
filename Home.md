@@ -16,5 +16,10 @@ The video game Sorcer Striker, first released in 1993, is a “shoot’em up” 
        -Github:https://github.com/MiguelIglesiasAbarca
 ### -Lluc Cid i Bernal
        -https://github.com/Lluccib
+### -Miguel Turmo Palau 
+        -https://github.com/miguelturmo
+### -Ferran Llobet Xatart
+        -https://github.com/Ferran-LX
+
 
      
