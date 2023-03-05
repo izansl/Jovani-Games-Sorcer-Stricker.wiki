@@ -1,12 +1,13 @@
 # - Mood analysis: 
 The game art mood is mainly science fantasy-themed, since the story itself narrates a fantastic situation, where our main characters are going to fight with beings that do not exist in real life, the goblins. It is for this reason understandable to imagine that the game art mood will be, as we have mentioned, science fiction.
+
 <img  src="https://user-images.githubusercontent.com/125640186/222989552-cdf377c6-bd97-491b-9e95-b8747eb15f74.png" width="30%" height="20%">
 <img  src="https://user-images.githubusercontent.com/125640186/222989565-5cc118ea-9ea3-4c38-a46c-2a80831710fc.png" width="20%" height="20%">
                  
 As the game progresses, we find ourselves with landscapes, scenarios, and enemies that are further from reality, and each time we find ourselves with more desolate, empty, and hopeless landscapes.
 
 # - Sprites: 
-
+### Floating Castle Town
 <img  src="https://user-images.githubusercontent.com/125640186/222989608-4b2d4967-9db4-4c4f-92e6-dadae90da87a.png" width="20%" height="20%">
 <img  src="https://user-images.githubusercontent.com/125640186/222989619-a911f72a-df31-4e00-9172-4c5a3a8ad034.png" width="20%" height="20%">
 <img  src="https://user-images.githubusercontent.com/125640186/222989625-c23ed345-6910-43cd-a78a-b4c693d0b2c0.png" width="20%" height="20%">
@@ -27,6 +28,32 @@ As the game progresses, we find ourselves with landscapes, scenarios, and enemie
 <img  src="https://user-images.githubusercontent.com/125640186/222989786-67918067-d165-4350-b150-ac7fe6b42ecb.png" width="20%" height="20%">
 <img  src="https://user-images.githubusercontent.com/125640186/222989802-d27e2243-8c7c-4818-ab6b-682ace781c27.png" width="20%" height="20%">
 <img  src="https://user-images.githubusercontent.com/125640186/222989812-4f66f23b-bae5-4366-ba18-e67f97f67313.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222989859-f827c2ad-67db-462d-b9b8-ffcfcaa415d7.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222989865-38308cf6-d706-4432-9ba0-3860bb8ccfff.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222989869-af4a44d9-dd51-441c-83d8-fd889237dabc.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222989880-667ba039-5319-4974-aa7f-2255f9d69de2.png" width="20%" height="20%">
+
+### Brigadoon
+<img  src="https://user-images.githubusercontent.com/125640186/222990077-08717e7b-77d3-4e19-ba81-eab796dd26e5.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222990088-46a6ff20-fe9e-43b1-98ad-50441e381de5.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222990100-ac763e63-7330-4c0d-b4ec-2cba65de139c.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222990105-3c943fd7-f90e-4d26-bd92-a42339e250a6.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222990119-47579e87-c50d-48b7-856a-16eeb2728dde.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222990138-153754e8-e2f0-4113-a655-de88f15af0ab.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222990148-a42a043b-5bf3-4935-b918-2a39ca9f1c2e.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222990158-51da21d8-ddd1-4e05-848f-7d8ec2b61517.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222990168-bc4c4cb9-9afd-4903-9817-776167af2590.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222990182-0a3da054-b7f5-4998-b331-2919be2490f8.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222990189-a7b7cbc2-48c2-4e36-959e-8d372392ef80.png" width="20%" height="20%">
+<img  src="https://user-images.githubusercontent.com/125640186/222990199-835cc260-668e-48d9-b079-745ffe0bc4bc.png" width="20%" height="20%">
+
+### Dark Dungeon
+<img  src="" width="20%" height="20%">
+<img  src="" width="20%" height="20%">
+<img  src="" width="20%" height="20%">
+<img  src="" width="20%" height="20%">
+<img  src="" width="20%" height="20%">
+<img  src="" width="20%" height="20%">
 <img  src="" width="20%" height="20%">
 <img  src="" width="20%" height="20%">
 <img  src="" width="20%" height="20%">
