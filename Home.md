@@ -10,16 +10,12 @@ The video game Sorcer Striker, first released in 1993, is a “shoot’em up” 
  <img  src="https://github.com/izansl/Projecte-1/blob/main/ARC_Sorcer_Striker_(Mah%C5%8D_Daisakusen).png" width="50%" height="50%">
 
 ## Members
-### -Izan Sánchez Lozano
-       [https://github.com/izansl](https://github.com/izansl)
-### -Miguel Iglesias Abarca
-       [https://github.com/MiguelIglesiasAbarca](https://github.com/MiguelIglesiasAbarca)
-### -Lluc Cid i Bernal
-       https://github.com/Lluccib
-### -Miguel Turmo Palau 
-       [https://github.com/miguelturmo](https://github.com/miguelturmo)
-### -Ferran Llobet Xatart
-       [https://github.com/Ferran-LX](https://github.com/Ferran-LX)
+### -Izan Sánchez Lozano [[GitHub](https://github.com/izansl)]
+       
+### -Miguel Iglesias Abarca [[GitHub](https://github.com/MiguelIglesiasAbarca)]
 
+### -Lluc Cid i Bernal [[GitHub](https://github.com/Lluccib)]
 
-     
+### -Miguel Turmo Palau [[GitHub](https://github.com/miguelturmo)]
+
+### -Ferran Llobet Xatart [[GitHub](https://github.com/Ferran-LX)] 
